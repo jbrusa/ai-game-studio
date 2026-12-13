@@ -3,13 +3,32 @@
 .env.*
 !.env.example
 
-# Claude Code (réglages locaux)
-.claude/settings.local.json
+# Godot
+game/.godot/
+.godot/
+*.translation
+# Sauf les textes du jeu : project.godot les déclare, ils doivent exister dès le clonage
+!game/textes/**/*.translation
+builds/
+export/
+
+# Runtime du studio (tableau de bord, statuts en direct)
+logs/runtime/
+
+# Dépôts manuels (on garde seulement le README)
+inbox/*
+!inbox/README.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
 
 # Système
-.DS_Store
 Thumbs.db
-Desktop.ini
+.DS_Store
+desktop.ini
 
-# Journaux
-*.log
+# Fichiers temporaires Blender
+*.blend1
+*.blend2

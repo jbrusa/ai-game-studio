@@ -1,0 +1,13 @@
+{
+  "_comment": "Identifiants winget et versions. Laisser version vide = dernière version stable. Fixez une version (ex. \"4.5.1\") pour que toute l'équipe utilise la même.",
+  "packages": {
+    "git":     { "winget_id": "Git.Git",                   "version": "" },
+    "gitlfs":  { "winget_id": "GitHub.GitLFS",             "version": "" },
+    "python":  { "winget_id": "Python.Python.3.12",        "version": "", "scope": "user" },
+    "godot":   { "winget_id": "GodotEngine.GodotEngine",   "version": "" },
+    "blender": { "winget_id": "BlenderFoundation.Blender", "version": "" },
+    "gh":      { "winget_id": "GitHub.cli",                "version": "" },
+    "ffmpeg":  { "winget_id": "Gyan.FFmpeg",               "version": "" }
+  },
+  "godot_min_version": "4.3"
+}

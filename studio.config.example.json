@@ -1,0 +1,52 @@
+{
+  "project": {
+    "name": "Mon Jeu",
+    "slug": "mon-jeu",
+    "dimension": "3D",
+    "description": "",
+    "languages": ["fr"],
+    "created": ""
+  },
+  "git": {
+    "remote": "local",
+    "commit_mode": "validation",
+    "github_repo": ""
+  },
+  "directeur": {
+    "ton": "simple"
+  },
+  "paths": {
+    "godot": "",
+    "blender": "",
+    "python": "python",
+    "ffmpeg": ""
+  },
+  "external_tools": {
+    "meshy": false,
+    "elevenlabs": false,
+    "openai_images": false,
+    "suno": false
+  },
+  "models": {
+    "openai_image_model": "gpt-image-1",
+    "elevenlabs_tts_model": "eleven_multilingual_v2",
+    "elevenlabs_default_voice_id": ""
+  },
+  "budget": {
+    "_comment": "confirm_above : au-delà de ce coût estimé pour un lot, le directeur demande l'accord de l'utilisateur.",
+    "confirm_above": {
+      "meshy_credits": 100,
+      "elevenlabs_characters": 20000,
+      "openai_usd": 2.0,
+      "suno_credits": 50
+    }
+  },
+  "pricing": {
+    "_comment": "Tarifs indicatifs utilisés pour ESTIMER les coûts quand l'API ne les renvoie pas. À ajuster selon vos offres.",
+    "openai_usd_per_1m_output_tokens": 40.0,
+    "openai_usd_per_1m_input_tokens": 10.0
+  },
+  "dashboard": {
+    "port": 8765
+  }
+}

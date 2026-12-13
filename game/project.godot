@@ -1,0 +1,28 @@
+; Fichier de projet Godot 4. Le nom et la scène principale sont réglés par setup/setup.ps1 -Action configure.
+
+config_version=5
+
+[application]
+
+config/name="Mon Jeu"
+run/main_scene="res://scenes/main_3d.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="res://default_bus_layout.tres"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/studio_tools/plugin.cfg")
+
+[input]
+
+; Les actions d'entrée sont ajoutées ici par le directeur (voir les rapports du programmeur-gameplay).

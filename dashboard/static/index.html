@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio : tableau de bord</title>
+<!-- Icônes Font Awesome 6 (gratuites). Sans connexion internet, les icônes ne s'affichent simplement pas. -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="titre-projet">
+    <h1 id="projet">Studio</h1>
+    <p class="sous-titre" id="sous-titre">Tableau de bord</p>
+  </div>
+
+  <div class="bandeau" aria-label="Tokens et crédits">
+    <div class="bandeau-bloc">
+      <span class="bandeau-label"><i class="fa-solid fa-coins"></i> Tokens</span>
+      <div id="tokens" class="bandeau-valeurs"></div>
+    </div>
+    <div class="bandeau-bloc">
+      <span class="bandeau-label"><i class="fa-solid fa-credit-card"></i> Crédits</span>
+      <div id="credits" class="bandeau-valeurs"></div>
+      <button id="rafraichir-soldes" title="Interroge les services pour lire les soldes (appels gratuits)"><i class="fa-solid fa-rotate"></i></button>
+    </div>
+  </div>
+
+  <div class="entete-droite">
+    <label class="interrupteur"><input type="checkbox" id="alerte-son"> Alerte sonore</label>
+    <span class="maj" id="maj">connexion…</span>
+  </div>
+</header>
+
+<section id="alerte" class="alerte cache" role="alert" aria-live="assertive">
+  <i class="fa-solid fa-hand alerte-icone"></i>
+  <div>
+    <div class="alerte-titre" id="alerte-titre"></div>
+    <div class="alerte-msg" id="alerte-msg"></div>
+    <div class="alerte-aide" id="alerte-aide"></div>
+  </div>
+</section>
+
+<main>
+  <h2>L'équipe du studio</h2>
+  <div id="equipe" class="equipe"></div>
+</main>
+
+<!-- Onglets des panneaux de droite : ils suivent le bord du panneau ouvert -->
+<nav class="onglets" aria-label="Panneaux">
+  <button id="onglet-historique" class="poignee" aria-expanded="false" title="Afficher ou masquer l'historique">
+    <i class="fa-solid fa-clock-rotate-left"></i><span class="libelle">Historique</span><span class="compteur" id="nb-historique">0</span>
+  </button>
+  <button id="onglet-commits" class="poignee" aria-expanded="false" title="Afficher ou masquer les commits">
+    <i class="fa-solid fa-code-commit"></i><span class="libelle">Commits</span><span class="compteur" id="nb-commits">0</span>
+  </button>
+</nav>
+
+<aside id="historique" class="panneau ferme" aria-label="Historique">
+  <div class="panneau-contenu">
+    <div class="historique-tete">
+      <div class="historique-titre">
+        <h2 id="historique-titre">Historique</h2>
+        <button id="retirer-filtre" class="cache" title="Afficher l'historique de toute l'équipe"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <button id="fermer" title="Masquer le panneau"><i class="fa-solid fa-angles-right"></i></button>
+    </div>
+    <section>
+      <h3>Dernières générations</h3>
+      <ul id="generations" class="liste"></ul>
+    </section>
+    <section>
+      <h3>Activité</h3>
+      <ul id="evenements" class="liste"></ul>
+    </section>
+  </div>
+</aside>
+
+<aside id="commits" class="panneau ferme" aria-label="Commits">
+  <div class="panneau-contenu">
+    <div class="historique-tete">
+      <div class="historique-titre">
+        <h2>Commits</h2>
+        <span class="branche-courante" id="branche-courante"></span>
+      </div>
+      <button id="fermer-commits" title="Masquer le panneau"><i class="fa-solid fa-angles-right"></i></button>
+    </div>
+    <ul id="liste-commits" class="liste commits"></ul>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
